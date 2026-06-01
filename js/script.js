@@ -293,16 +293,16 @@ function enviarParaWhatsApp(cardId) {
     const produto = produtosData[estado.categoria][estado.produtoIndex];
     const imagemSelecionada = produto.cores[estado.corSelecionada].imagens[estado.imagemAtual];
 
-    // Montar mensagem detalhada
+    // Montar mensagem detalhada em texto simples (sem emojis)
     const mensagem = `
-🛍️ *PEDIDO IMPACTO FIT*
+*PEDIDO IMPACTO FIT*
 
-📦 *Produto:* ${produto.nome}
-🎨 *Cor:* ${estado.corSelecionada}
-📏 *Tamanho:* ${estado.tamanhoSelecionado}
-📊 *Quantidade:* ${estado.quantidade}
-💰 *Preço Unitário:* R$ ${produto.preco}
-💵 *Total:* R$ ${(parseFloat(produto.preco.replace(',', '.')) * estado.quantidade).toFixed(2)}
+*Produto:* ${produto.nome}
+*Cor:* ${estado.corSelecionada}
+*Tamanho:* ${estado.tamanhoSelecionado}
+*Quantidade:* ${estado.quantidade}
+*Preço Unitário:* R$ ${produto.preco}
+*Total:* R$ ${(parseFloat(produto.preco.replace(',', '.')) * estado.quantidade).toFixed(2)}
 
 Gostaria de mais informações sobre este produto!
     `.trim();

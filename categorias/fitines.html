@@ -12,8 +12,7 @@
     <header>
         <div class="logo-texto">IMPACTO <span>FIT</span></div>
         <nav>
-            <a href="../index.html">INÍCIO</a>
-            <a href="fitines.html">COLEÇÕES</a>
+            <a href="../index.html">HOME</a>
         </nav>
     </header>
 
@@ -21,37 +20,36 @@
         <h2 class="titulo-sessao">Roupas Fitness</h2>
 
         <div class="produtos-grid">
-            <!-- PRODUTO 01 - LEGGING DOURADA -->
+            <!-- PRODUTO 01 -   -->
             <div class="produto-card" id="card-legging-dourada">
                 <div class="produto-img">
                     <img class="imagem-principal" src="https://via.placeholder.com/600x700?text=Legging+Dourada+Frente" alt="Legging Dourada">
                     <span class="imagem-contador">1/3</span>
-                    <div class="botoes-foto">
-                        <button class="btn-anterior">← Ant.</button>
-                        <button class="btn-proxima">Próx. →</button>
-                    </div>
+                    <button class="btn-anterior" aria-label="Imagem anterior"><i class="fas fa-chevron-left"></i></button>
+                    <button class="btn-proxima" aria-label="Próxima imagem"><i class="fas fa-chevron-right"></i></button>
                 </div>
                 
-                <h3>Legging Dourada Impacto</h3>
+                <h3>Nome do produto 01</h3>
                 
                 <div class="opcoes-produto">
                     <!-- Seletor de Cores -->
                     <div class="grupo-opcao">
                         <label>🎨 Cor:</label>
-                        <div class="seletor-cores">
-                            <button class="botao-cor ativo" data-cor="Dourado" style="background-color: #D4AF37;" title="Dourado">D</button>
-                            <button class="botao-cor" data-cor="Preto" style="background-color: #1a1a1a;" title="Preto">P</button>
-                            <button class="botao-cor" data-cor="Rosa" style="background-color: #D97BA2;" title="Rosa">R</button>
-                            <button class="botao-cor" data-cor="Branco" style="background-color: #ffffff; color: #1a1a1a;" title="Branco">B</button>
-                            <button class="botao-cor" data-cor="Vermelho" style="background-color: #ff0000;" title="Vermelho">V</button>
-                        </div>
+                        <select class="seletor-cores">
+                           <option value="selecione"selected disabled>Selecione uma cor</option>
+                            <option value="Dourado">Dourado</option>
+                            <option value="Preto">Preto</option>
+                            <option value="Rosa">Rosa</option>
+                            <option value="Branco">Branco</option>
+                            <option value="Vermelho">Vermelho</option>
+                        </select>
                     </div>
 
                     <!-- Seletor de Tamanho -->
                     <div class="grupo-opcao">
                         <label>📏 Tamanho:</label>
                         <select class="seletor-tamanho">
-                            <option value="">Selecione um tamanho</option>
+                            <option value="selecione" disabled selected>Selecione um tamanho</option>
                             <option value="PP">PP (Extra Pequeno)</option>
                             <option value="P">P (Pequeno)</option>
                             <option value="M">M (Médio)</option>
@@ -73,34 +71,33 @@
                 <button class="btn-comprar">Enviar Pedido</button>
             </div>
 
-            <!-- PRODUTO 02 - TOP FITNESS PREMIUM -->
+            <!-- PRODUTO 02 -  -->
             <div class="produto-card" id="card-top-fitness">
                 <div class="produto-img">
                     <img class="imagem-principal" src="https://via.placeholder.com/600x700?text=Top+Rosa+Frente" alt="Top Fitness">
                     <span class="imagem-contador">1/3</span>
-                    <div class="botoes-foto">
-                        <button class="btn-anterior">← Ant.</button>
-                        <button class="btn-proxima">Próx. →</button>
-                    </div>
+                    <button class="btn-anterior" aria-label="Imagem anterior"><i class="fas fa-chevron-left"></i></button>
+                    <button class="btn-proxima" aria-label="Próxima imagem"><i class="fas fa-chevron-right"></i></button>
                 </div>
                 
-                <h3>Top Fitness Premium</h3>
+                <h3>Nome do produto 02</h3>
                 
                 <div class="opcoes-produto">
                     <!-- Seletor de Cores -->
                     <div class="grupo-opcao">
                         <label>🎨 Cor:</label>
-                        <div class="seletor-cores">
-                            <button class="botao-cor ativo" data-cor="Rosa" style="background-color: #D97BA2;" title="Rosa">R</button>
-                            <button class="botao-cor" data-cor="Branco" style="background-color: #f5f5f5; color: #1a1a1a;" title="Branco">B</button>
-                        </div>
+                        <select class="seletor-cores">
+                            <option value="selecione"selected disabled>Selecione uma cor</option>
+                            <option value="Rosa">Rosa</option>
+                            <option value="Branco">Branco</option>
+                        </select>
                     </div>
 
                     <!-- Seletor de Tamanho -->
                     <div class="grupo-opcao">
                         <label>📏 Tamanho:</label>
                         <select class="seletor-tamanho">
-                            <option value="">Selecione um tamanho</option>
+                            <option value="selecione" disabled selected>Selecione um tamanho</option>
                             <option value="PP">PP (Extra Pequeno)</option>
                             <option value="P">P (Pequeno)</option>
                             <option value="M">M (Médio)</option>
@@ -122,26 +119,29 @@
                 <button class="btn-comprar">Enviar Pedido</button>
             </div>
 
-            <!-- PRODUTO 03 - CONJUNTO FITNESS IMPACTO -->
+            <!-- PRODUTO 03 -  -->
             <div class="produto-card" id="card-conjunto-fitness">
                 <div class="produto-img">
                     <img class="imagem-principal" src="https://via.placeholder.com/600x700?text=Conjunto+Rosa+Frente" alt="Conjunto Fitness">
                     <span class="imagem-contador">1/3</span>
-                    <div class="botoes-foto">
-                        <button class="btn-anterior">← Ant.</button>
-                        <button class="btn-proxima">Próx. →</button>
-                    </div>
+                    <button class="btn-anterior" aria-label="Imagem anterior"><i class="fas fa-chevron-left"></i></button>
+                    <button class="btn-proxima" aria-label="Próxima imagem"><i class="fas fa-chevron-right"></i></button>
                 </div>
                 
-                <h3>Conjunto Fitness Impacto</h3>
+                <h3>Nome do produto 03</h3>
                 
                 <div class="opcoes-produto">
                     <!-- Seletor de Cores -->
                     <div class="grupo-opcao">
                         <label>🎨 Cor:</label>
                         <div class="seletor-cores">
-                            <button class="botao-cor ativo" data-cor="Rosa" style="background-color: #D97BA2;" title="Rosa">R</button>
-                            <button class="botao-cor" data-cor="Dourado" style="background-color: #D4AF37;" title="Dourado">D</button>
+                            <select class="seletor-cores">
+                                <option value="selecione"selected disabled>Selecione uma cor</option>
+                                <option value="Rosa">Rosa</option>
+                                <option value="Branco">Branco</option>
+                                <option value="Preto">Preto</option>
+                                <option value="Vermelho">Vermelho</option>
+                            </select>
                         </div>
                     </div>
 
@@ -149,7 +149,367 @@
                     <div class="grupo-opcao">
                         <label>📏 Tamanho:</label>
                         <select class="seletor-tamanho">
-                            <option value="">Selecione um tamanho</option>
+                            <option value="selecione" disabled selected>Selecione um tamanho</option>
+                            <option value="PP">PP (Extra Pequeno)</option>
+                            <option value="P">P (Pequeno)</option>
+                            <option value="M">M (Médio)</option>
+                            <option value="G">G (Grande)</option>
+                            <option value="GG">GG (Extra Grande)</option>
+                        </select>
+                    </div>
+
+                    <!-- Seletor de Quantidade -->
+                    <div class="grupo-opcao">
+                        <label>📊 Quantidade:</label>
+                        <div class="grupo-quantidade">
+                            <input type="number" class="quantidade-input" value="1" min="1" max="99">
+                        </div>
+                    </div>
+                </div>
+
+                <p class="preco">R$ 0,00</p>
+                <button class="btn-comprar">Enviar Pedido</button>
+            </div>
+             <!-- PRODUTO 03  -->
+            <div class="produto-card" id="card-conjunto-fitness">
+                <div class="produto-img">
+                    <img class="imagem-principal" src="https://via.placeholder.com/600x700?text=Conjunto+Rosa+Frente" alt="Conjunto Fitness">
+                    <span class="imagem-contador">1/3</span>
+                    <button class="btn-anterior" aria-label="Imagem anterior"><i class="fas fa-chevron-left"></i></button>
+                    <button class="btn-proxima" aria-label="Próxima imagem"><i class="fas fa-chevron-right"></i></button>
+                </div>
+                
+                <h3>Nome do produto 04</h3>
+                
+                <div class="opcoes-produto">
+                    <!-- Seletor de Cores -->
+                    <div class="grupo-opcao">
+                        <label>🎨 Cor:</label>
+                        <div class="seletor-cores">
+                            <select class="seletor-cores">
+                                <option value="selecione"selected disabled>Selecione uma cor</option>
+                                <option value="Rosa">Rosa</option>
+                                <option value="Branco">Branco</option>
+                                <option value="Preto">Preto</option>
+                                <option value="Vermelho">Vermelho</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Seletor de Tamanho -->
+                    <div class="grupo-opcao">
+                        <label>📏 Tamanho:</label>
+                        <select class="seletor-tamanho">
+                            <option value="selecione" disabled selected>Selecione um tamanho</option>
+                            <option value="PP">PP (Extra Pequeno)</option>
+                            <option value="P">P (Pequeno)</option>
+                            <option value="M">M (Médio)</option>
+                            <option value="G">G (Grande)</option>
+                            <option value="GG">GG (Extra Grande)</option>
+                        </select>
+                    </div>
+
+                    <!-- Seletor de Quantidade -->
+                    <div class="grupo-opcao">
+                        <label>📊 Quantidade:</label>
+                        <div class="grupo-quantidade">
+                            <input type="number" class="quantidade-input" value="1" min="1" max="99">
+                        </div>
+                    </div>
+                </div>
+
+                <p class="preco">R$ 0,00</p>
+                <button class="btn-comprar">Enviar Pedido</button>
+            </div>
+
+             <!-- PRODUTO 04  -->
+            <div class="produto-card" id="card-conjunto-fitness">
+                <div class="produto-img">
+                    <img class="imagem-principal" src="https://via.placeholder.com/600x700?text=Conjunto+Rosa+Frente" alt="Conjunto Fitness">
+                    <span class="imagem-contador">1/3</span>
+                    <button class="btn-anterior" aria-label="Imagem anterior"><i class="fas fa-chevron-left"></i></button>
+                    <button class="btn-proxima" aria-label="Próxima imagem"><i class="fas fa-chevron-right"></i></button>
+                </div>
+                
+                <h3>Nome do produto 05</h3>
+                
+                <div class="opcoes-produto">
+                    <!-- Seletor de Cores -->
+                    <div class="grupo-opcao">
+                        <label>🎨 Cor:</label>
+                        <div class="seletor-cores">
+                            <select class="seletor-cores">
+                                <option value="selecione"selected disabled>Selecione uma cor</option>
+                                <option value="Rosa">Rosa</option>
+                                <option value="Branco">Branco</option>
+                                <option value="Preto">Preto</option>
+                                <option value="Vermelho">Vermelho</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Seletor de Tamanho -->
+                    <div class="grupo-opcao">
+                        <label>📏 Tamanho:</label>
+                        <select class="seletor-tamanho">
+                            <option value="selecione" disabled selected>Selecione um tamanho</option>
+                            <option value="PP">PP (Extra Pequeno)</option>
+                            <option value="P">P (Pequeno)</option>
+                            <option value="M">M (Médio)</option>
+                            <option value="G">G (Grande)</option>
+                            <option value="GG">GG (Extra Grande)</option>
+                        </select>
+                    </div>
+
+                    <!-- Seletor de Quantidade -->
+                    <div class="grupo-opcao">
+                        <label>📊 Quantidade:</label>
+                        <div class="grupo-quantidade">
+                            <input type="number" class="quantidade-input" value="1" min="1" max="99">
+                        </div>
+                    </div>
+                </div>
+
+                <p class="preco">R$ 0,00</p>
+                <button class="btn-comprar">Enviar Pedido</button>
+            </div>
+             <!-- PRODUTO 05 -->
+            <div class="produto-card" id="card-conjunto-fitness">
+                <div class="produto-img">
+                    <img class="imagem-principal" src="https://via.placeholder.com/600x700?text=Conjunto+Rosa+Frente" alt="Conjunto Fitness">
+                    <span class="imagem-contador">1/3</span>
+                    <button class="btn-anterior" aria-label="Imagem anterior"><i class="fas fa-chevron-left"></i></button>
+                    <button class="btn-proxima" aria-label="Próxima imagem"><i class="fas fa-chevron-right"></i></button>
+                </div>
+                
+                <h3>Nome do produto 06</h3>
+                
+                <div class="opcoes-produto">
+                    <!-- Seletor de Cores -->
+                    <div class="grupo-opcao">
+                        <label>🎨 Cor:</label>
+                        <div class="seletor-cores">
+                            <select class="seletor-cores">
+                                <option value="selecione"selected disabled>Selecione uma cor</option>
+                                <option value="Rosa">Rosa</option>
+                                <option value="Branco">Branco</option>
+                                <option value="Preto">Preto</option>
+                                <option value="Vermelho">Vermelho</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Seletor de Tamanho -->
+                    <div class="grupo-opcao">
+                        <label>📏 Tamanho:</label>
+                        <select class="seletor-tamanho">
+                            <option value="selecione" disabled selected>Selecione um tamanho</option>
+                            <option value="PP">PP (Extra Pequeno)</option>
+                            <option value="P">P (Pequeno)</option>
+                            <option value="M">M (Médio)</option>
+                            <option value="G">G (Grande)</option>
+                            <option value="GG">GG (Extra Grande)</option>
+                        </select>
+                    </div>
+
+                    <!-- Seletor de Quantidade -->
+                    <div class="grupo-opcao">
+                        <label>📊 Quantidade:</label>
+                        <div class="grupo-quantidade">
+                            <input type="number" class="quantidade-input" value="1" min="1" max="99">
+                        </div>
+                    </div>
+                </div>
+
+                <p class="preco">R$ 0,00</p>
+                <button class="btn-comprar">Enviar Pedido</button>
+            </div>
+             <!-- PRODUTO 06 -->
+            <div class="produto-card" id="card-conjunto-fitness">
+                <div class="produto-img">
+                    <img class="imagem-principal" src="https://via.placeholder.com/600x700?text=Conjunto+Rosa+Frente" alt="Conjunto Fitness">
+                    <span class="imagem-contador">1/3</span>
+                    <button class="btn-anterior" aria-label="Imagem anterior"><i class="fas fa-chevron-left"></i></button>
+                    <button class="btn-proxima" aria-label="Próxima imagem"><i class="fas fa-chevron-right"></i></button>
+                </div>
+                
+                <h3>Nome do produto 07</h3>
+                
+                <div class="opcoes-produto">
+                    <!-- Seletor de Cores -->
+                    <div class="grupo-opcao">
+                        <label>🎨 Cor:</label>
+                        <div class="seletor-cores">
+                            <select class="seletor-cores">
+                                <option value="selecione"selected disabled>Selecione uma cor</option>
+                                <option value="Rosa">Rosa</option>
+                                <option value="Branco">Branco</option>
+                                <option value="Preto">Preto</option>
+                                <option value="Vermelho">Vermelho</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Seletor de Tamanho -->
+                    <div class="grupo-opcao">
+                        <label>📏 Tamanho:</label>
+                        <select class="seletor-tamanho">
+                            <option value="selecione" disabled selected>Selecione um tamanho</option>
+                            <option value="PP">PP (Extra Pequeno)</option>
+                            <option value="P">P (Pequeno)</option>
+                            <option value="M">M (Médio)</option>
+                            <option value="G">G (Grande)</option>
+                            <option value="GG">GG (Extra Grande)</option>
+                        </select>
+                    </div>
+
+                    <!-- Seletor de Quantidade -->
+                    <div class="grupo-opcao">
+                        <label>📊 Quantidade:</label>
+                        <div class="grupo-quantidade">
+                            <input type="number" class="quantidade-input" value="1" min="1" max="99">
+                        </div>
+                    </div>
+                </div>
+
+                <p class="preco">R$ 0,00</p>
+                <button class="btn-comprar">Enviar Pedido</button>
+            </div>
+             <!-- PRODUTO 07 -->
+            <div class="produto-card" id="card-conjunto-fitness">
+                <div class="produto-img">
+                    <img class="imagem-principal" src="https://via.placeholder.com/600x700?text=Conjunto+Rosa+Frente" alt="Conjunto Fitness">
+                    <span class="imagem-contador">1/3</span>
+                    <button class="btn-anterior" aria-label="Imagem anterior"><i class="fas fa-chevron-left"></i></button>
+                    <button class="btn-proxima" aria-label="Próxima imagem"><i class="fas fa-chevron-right"></i></button>
+                </div>
+                
+                <h3>Nome do produto 08</h3>
+                
+                <div class="opcoes-produto">
+                    <!-- Seletor de Cores -->
+                    <div class="grupo-opcao">
+                        <label>🎨 Cor:</label>
+                        <div class="seletor-cores">
+                            <select class="seletor-cores">
+                                <option value="selecione"selected disabled>Selecione uma cor</option>
+                                <option value="Rosa">Rosa</option>
+                                <option value="Branco">Branco</option>
+                                <option value="Preto">Preto</option>
+                                <option value="Vermelho">Vermelho</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Seletor de Tamanho -->
+                    <div class="grupo-opcao">
+                        <label>📏 Tamanho:</label>
+                        <select class="seletor-tamanho">
+                            <option value="selecione" disabled selected>Selecione um tamanho</option>
+                            <option value="PP">PP (Extra Pequeno)</option>
+                            <option value="P">P (Pequeno)</option>
+                            <option value="M">M (Médio)</option>
+                            <option value="G">G (Grande)</option>
+                            <option value="GG">GG (Extra Grande)</option>
+                        </select>
+                    </div>
+
+                    <!-- Seletor de Quantidade -->
+                    <div class="grupo-opcao">
+                        <label>📊 Quantidade:</label>
+                        <div class="grupo-quantidade">
+                            <input type="number" class="quantidade-input" value="1" min="1" max="99">
+                        </div>
+                    </div>
+                </div>
+
+                <p class="preco">R$ 0,00</p>
+                <button class="btn-comprar">Enviar Pedido</button>
+            </div>
+
+            <!-- PRODUTO 08 -->
+            <div class="produto-card" id="card-conjunto-fitness">
+                <div class="produto-img">
+                    <img class="imagem-principal" src="https://via.placeholder.com/600x700?text=Conjunto+Rosa+Frente" alt="Conjunto Fitness">
+                    <span class="imagem-contador">1/3</span>
+                    <button class="btn-anterior" aria-label="Imagem anterior"><i class="fas fa-chevron-left"></i></button>
+                    <button class="btn-proxima" aria-label="Próxima imagem"><i class="fas fa-chevron-right"></i></button>
+                </div>
+                
+                <h3>Nome do produto 09</h3>
+                
+                <div class="opcoes-produto">
+                    <!-- Seletor de Cores -->
+                    <div class="grupo-opcao">
+                        <label>🎨 Cor:</label>
+                        <div class="seletor-cores">
+                            <select class="seletor-cores">
+                                <option value="selecione"selected disabled>Selecione uma cor</option>
+                                <option value="Rosa">Rosa</option>
+                                <option value="Branco">Branco</option>
+                                <option value="Preto">Preto</option>
+                                <option value="Vermelho">Vermelho</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Seletor de Tamanho -->
+                    <div class="grupo-opcao">
+                        <label>📏 Tamanho:</label>
+                        <select class="seletor-tamanho">
+                            <option value="selecione" disabled selected>Selecione um tamanho</option>
+                            <option value="PP">PP (Extra Pequeno)</option>
+                            <option value="P">P (Pequeno)</option>
+                            <option value="M">M (Médio)</option>
+                            <option value="G">G (Grande)</option>
+                            <option value="GG">GG (Extra Grande)</option>
+                        </select>
+                    </div>
+
+                    <!-- Seletor de Quantidade -->
+                    <div class="grupo-opcao">
+                        <label>📊 Quantidade:</label>
+                        <div class="grupo-quantidade">
+                            <input type="number" class="quantidade-input" value="1" min="1" max="99">
+                        </div>
+                    </div>
+                </div>
+
+                <p class="preco">R$ 0,00</p>
+                <button class="btn-comprar">Enviar Pedido</button>
+            </div>
+
+            <!-- PRODUTO 09 -->
+            <div class="produto-card" id="card-conjunto-fitness">
+                <div class="produto-img">
+                    <img class="imagem-principal" src="https://via.placeholder.com/600x700?text=Conjunto+Rosa+Frente" alt="Conjunto Fitness">
+                    <span class="imagem-contador">1/3</span>
+                    <button class="btn-anterior" aria-label="Imagem anterior"><i class="fas fa-chevron-left"></i></button>
+                    <button class="btn-proxima" aria-label="Próxima imagem"><i class="fas fa-chevron-right"></i></button>
+                </div>
+                
+                <h3>Nome do produto 10</h3>
+                
+                <div class="opcoes-produto">
+                    <!-- Seletor de Cores -->
+                    <div class="grupo-opcao">
+                        <label>🎨 Cor:</label>
+                        <div class="seletor-cores">
+                            <select class="seletor-cores">
+                                <option value="selecione"selected disabled>Selecione uma cor</option>
+                                <option value="Rosa">Rosa</option>
+                                <option value="Branco">Branco</option>
+                                <option value="Preto">Preto</option>
+                                <option value="Vermelho">Vermelho</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <!-- Seletor de Tamanho -->
+                    <div class="grupo-opcao">
+                        <label>📏 Tamanho:</label>
+                        <select class="seletor-tamanho">
+                            <option value="selecione" disabled selected>Selecione um tamanho</option>
                             <option value="PP">PP (Extra Pequeno)</option>
                             <option value="P">P (Pequeno)</option>
                             <option value="M">M (Médio)</option>
@@ -180,11 +540,6 @@
         <span class="texto-whatsapp">Falar com Atendente</span>
     </a>
 
-    <!-- FOOTER -->
-    <footer>
-        <p>&copy; 2026 IMPACTO FIT - Todos os direitos reservados.</p>
-        <p>Fortaleza, Ceará</p>
-    </footer>
 
     <!-- Script -->
     <script src="../js/script.js"></script>
